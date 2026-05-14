@@ -1,0 +1,399 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+
+body,html {
+    width: 100%;
+    height: 100%;
+    font-family: Assistant, system-ui, BlinkMacSystemFont, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+@font-face {
+    font-family: Brittany;
+    src: url(./Brittany\ Signature\ Demo.otf);
+}
+main{
+    height: 100%;
+    width: 100%;
+    padding: 20px 100px;
+}
+
+.section1{
+    height: 10%;
+    width: 100%;
+}
+
+nav{
+    height: 100px;
+    width: 100%;
+    padding: 0 25px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 25px;
+    align-items: center;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.185);
+}
+
+nav>.top-left>h1{
+    font-size: 40px;
+}
+nav .center{
+    display: flex;
+    gap: 80px;
+}
+.center a{
+    font-size: 20px;
+    text-decoration: none;
+    color: #000;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+nav>.top-right{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+nav>.top-right>#search{
+    font-size: 25px;
+}
+nav>.top-right>img{
+    width: 35px;
+}
+
+nav>.top-right>#cart{
+    font-size: 25px;
+    background-color: #000;
+    color: white;
+    padding: 20px 20px;
+    border-radius: 50px;
+}
+
+.section2{
+    height: 100%;
+    width: 100%;
+}
+
+.Mid{    
+    height: calc(100% - 300px);
+    width: 100%;
+    position: relative;
+    
+}
+
+.Mid>.Mid-top{
+    display: flex;
+    justify-content: center;
+    height: 50%;
+    width: 100%;
+  
+}
+
+.Mid-top>.Left{
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    padding: 50px 20px;
+    height: 100%;
+    width: 22%;
+}
+
+.Mid-top>.Left>.image>img{
+    width: 100px;
+}
+
+.Mid-top>.Left>.Heading{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.Mid-top>.Left>.Heading>h5{
+    font-size: 22px;
+    color: #000;
+    font-weight: 500;
+}
+.Mid-top>.Left>.Heading>h1{
+    font-size: 46px;
+    color: #000;
+    font-weight: 500;
+}
+.Mid-top>.center{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 60%;
+    width: 100%;
+    
+}
+.Mid-top>.center>.Main-center-Text{
+    text-align: center;
+    font-size: 50px;
+}
+.Mid-top>.center{
+    position: relative;
+}
+.Mid-top>.center>.flower{
+    position: absolute;
+    top: 80%;
+    left: 22%;
+
+}
+.Mid-top>.center>.flower>img{
+    width: 55px;
+}
+
+.Mid-top>.Right{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: 50px 20px;
+    height: 100%;
+    width: 24%;
+   
+}
+
+.Right>.pink-flower>img{
+    margin-left: 50%;
+    width: 100px;
+    right: 40px;
+}
+
+.Right>.Explore-more> img{
+    margin-left: 5%;
+    width: 14rem;
+}
+
+.Mid .Mid-center{
+    position: absolute;
+    top: 35%;
+    height: 100%;
+    width: 100%;
+    display: grid;
+    column-gap: 20px;
+    justify-content: center;
+    grid-template-columns: 14% 14% 14% 14% 14%;
+    grid-template-rows:  6% 4% 24% 2% 20% 14% ;
+    grid-template-areas: 
+    "center"
+    "left-mid-top center right-mid-top"
+    "left-mid left-mid-top center right-mid-top right-mid"
+    "left-mid left-mid-bottom center right-mid-top right-mid"
+    "left-mid left-mid-bottom center right-mid-bottom right-mid"
+    "left-mid-bottom center right-mid-bottom"
+    "center"
+    ;
+}
+
+.Mid-center .left-mid{
+
+    grid-area: left-mid;
+    background-image: url('https://i.pinimg.com/736x/d8/24/96/d82496604d110bb68edb6ca238fe9c88.jpg');
+    background-position: 60% 15%;
+    background-size:500px;
+    grid-column: 1/2;
+    margin-top: 100px;
+    height: 280px;
+    grid-row: 3/5;
+    border-radius: 25px;
+}
+.Mid-center .left-mid-top{
+    grid-area: left-mid-top;
+    background-image: url('https://i.pinimg.com/1200x/ca/a5/5c/caa55c27b2a863308ee1a00e6baf2cba.jpg');
+    background-size: cover;
+    background-position: 60% 15%;
+    height: 240px;
+    grid-column: 2/3;
+    grid-row: 2/3;
+    border-radius: 25px;
+}
+.Mid-center .left-mid-bottom{
+    background-image: url('https://i0.wp.com/sidewalkhustle.com/wp-content/uploads/2016/09/golf-3.jpg?resize=800,1056&ssl=1');
+    background-size: cover;
+    background-position: 60% 5%;
+    grid-area: left-mid-bottom;
+    grid-column: 2/3;
+    height: 300px;
+    grid-row: 4/6;
+    border-radius: 25px;
+}
+.Mid-center .center{
+    background-image: url('https://i.pinimg.com/1200x/31/74/49/317449a65da2ba3449890a7b32437c36.jpg');
+    background-size: cover;
+    background-position: 60% 15%;
+    grid-area: center;
+
+    grid-column: 3/4;
+    grid-row: 1/7;
+    border-radius: 25px;
+}
+.Mid-center .right-mid-top{
+    background-image: url('https://i.pinimg.com/736x/ca/82/98/ca82980adc055548fd1c9477a5b498c5.jpg');
+    background-size: cover;
+    background-position: 60% 15%;
+    grid-area: right-mid-top;
+    grid-column: 4/5;
+    grid-row: 2/4;
+    border-radius: 25px;
+}
+.Mid-center .right-mid-bottom{
+    background-image: url('https://i.pinimg.com/736x/ac/ed/31/aced31aaa395381a1e29413bef9d4fb4.jpg');
+    background-size: cover;
+    background-position: center;
+    grid-area: right-mid-bottom;
+    grid-column: 4/5;
+    grid-row: 5/6;
+    height: 300px;
+    border-radius: 25px;
+}
+.Mid-center .right-mid{
+    background-image: url('https://i.pinimg.com/736x/34/37/61/343761c5e96115b26a1a6db121010c61.jpg');
+    background-size: cover;
+    background-position: 60% 15%;
+    grid-area: right-mid;
+    margin-top: 100px;
+    height: 280px;
+    grid-column: 5/6;
+    grid-row: 3/5;
+    border-radius: 25px;
+}
+
+.center{
+    position: relative;
+}
+.center>img{
+    position: absolute;
+    top: -86px;
+    left: 30%;
+    width: 120px;
+}
+.Mid-bottom .right .symbole{
+    display: flex;
+    justify-content: center;
+    margin-top: 28%;
+    margin-right: 70%;
+}
+.Mid-bottom .right .symbole img{
+    width: 100px;
+}
+.Mid-bottom{
+    position: relative;
+}
+.Mid-bottom .left{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 320px;
+    right: 18%;
+    top: -220%;
+    position: absolute;
+}
+.Mid-bottom .left .years h1{
+    font-size: 40px;
+    font-weight: 500;
+}
+
+.Mid-bottom .left .red-dead-flower img{
+    width: 60px;
+}
+
+.section3{
+    height:24%;
+    width: 100%;
+    border-top: rgba(189, 189, 189, 0.502) 2px solid;
+    border-radius: 25px;
+}
+
+.section3>.bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+.section3 .bottom .bottom-left{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.bottom-left .paragraph p{
+    line-height: 60px;
+    font-size: 30px;
+    font-weight: 500;
+}
+.bottom-left .sign>h1{
+    font-size: 100px;
+    font-weight: 500;
+    font-family: Brittany;
+    text-decoration:underline#fcd854;
+    text-underline-offset: 35px;
+}
+
+.bottom-center{
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    height: 200px;
+    padding: 30px;
+    width: 600px;
+    margin-right: 10%;
+}
+
+.bottom-center .light-pink-flower img{
+    width: 100px;
+}
+
+.bottom-center .botton button{
+    border-radius: 20px;
+    padding: 20px; 
+    font-size: 40px;
+    border: 2px solid rgb(184, 174, 174);
+    background-color: transparent;
+}
+
+.bottom-center .paper-top img{
+    position: absolute;
+    width: 60px;
+    height: 50px;
+    opacity: 50%;
+    top: 0;
+    right: 0;
+}
+
+.bottom-right{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    
+}
+
+.bottom-right .date h5{
+    font-size: 20px;
+    font-weight: 500;
+} 
+.bottom-right .quote{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.bottom-right .quote .number{
+    font-size: 120px;
+    font-weight: 300;
+}
+.bottom-right .quote .quotes{
+    font-size: 35px;
+    font-weight: 500;
+}
+.bottom-right .quote i{
+    font-size: 70px;
+    color: white;
+    background-color: #000;
+    padding: 5px;
+    border-radius: 100px;
+}
